@@ -308,12 +308,12 @@ path.combo {
 <text x="640" y="105" class="combo tap">ENTER</text>
 </g>
 <g class="combo combopos-2">
-<rect rx="6" ry="6" x="595" y="29" width="28" height="26" class="combo"/>
-<text x="609" y="42" class="combo tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
+<rect rx="6" ry="6" x="595" y="85" width="28" height="26" class="combo"/>
+<text x="609" y="98" class="combo tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
 </g>
 <g class="combo combopos-3">
-<rect rx="6" ry="6" x="659" y="32" width="28" height="26" class="combo"/>
-<text x="673" y="45" class="combo tap">DELETE</text>
+<rect rx="6" ry="6" x="657" y="88" width="28" height="26" class="combo"/>
+<text x="671" y="101" class="combo tap">DELETE</text>
 </g>
 </g>
 </g>
@@ -510,12 +510,12 @@ path.combo {
 <text x="640" y="105" class="combo tap">ENTER</text>
 </g>
 <g class="combo combopos-2">
-<rect rx="6" ry="6" x="595" y="29" width="28" height="26" class="combo"/>
-<text x="609" y="42" class="combo tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
+<rect rx="6" ry="6" x="595" y="85" width="28" height="26" class="combo"/>
+<text x="609" y="98" class="combo tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
 </g>
 <g class="combo combopos-3">
-<rect rx="6" ry="6" x="659" y="32" width="28" height="26" class="combo"/>
-<text x="673" y="45" class="combo tap">DELETE</text>
+<rect rx="6" ry="6" x="657" y="88" width="28" height="26" class="combo"/>
+<text x="671" y="101" class="combo tap">DELETE</text>
 </g>
 </g>
 </g>
@@ -696,12 +696,12 @@ path.combo {
 <text x="640" y="105" class="combo tap">ENTER</text>
 </g>
 <g class="combo combopos-2">
-<rect rx="6" ry="6" x="595" y="29" width="28" height="26" class="combo"/>
-<text x="609" y="42" class="combo tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
+<rect rx="6" ry="6" x="595" y="85" width="28" height="26" class="combo"/>
+<text x="609" y="98" class="combo tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
 </g>
 <g class="combo combopos-3">
-<rect rx="6" ry="6" x="659" y="32" width="28" height="26" class="combo"/>
-<text x="673" y="45" class="combo tap">DELETE</text>
+<rect rx="6" ry="6" x="657" y="88" width="28" height="26" class="combo"/>
+<text x="671" y="101" class="combo tap">DELETE</text>
 </g>
 </g>
 </g>
@@ -879,12 +879,12 @@ path.combo {
 <text x="640" y="105" class="combo tap">ENTER</text>
 </g>
 <g class="combo combopos-2">
-<rect rx="6" ry="6" x="595" y="29" width="28" height="26" class="combo"/>
-<text x="609" y="42" class="combo tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
+<rect rx="6" ry="6" x="595" y="85" width="28" height="26" class="combo"/>
+<text x="609" y="98" class="combo tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
 </g>
 <g class="combo combopos-3">
-<rect rx="6" ry="6" x="659" y="32" width="28" height="26" class="combo"/>
-<text x="673" y="45" class="combo tap">DELETE</text>
+<rect rx="6" ry="6" x="657" y="88" width="28" height="26" class="combo"/>
+<text x="671" y="101" class="combo tap">DELETE</text>
 </g>
 </g>
 </g>
@@ -1057,12 +1057,12 @@ path.combo {
 <text x="640" y="105" class="combo tap">ENTER</text>
 </g>
 <g class="combo combopos-2">
-<rect rx="6" ry="6" x="595" y="29" width="28" height="26" class="combo"/>
-<text x="609" y="42" class="combo tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
+<rect rx="6" ry="6" x="595" y="85" width="28" height="26" class="combo"/>
+<text x="609" y="98" class="combo tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
 </g>
 <g class="combo combopos-3">
-<rect rx="6" ry="6" x="659" y="32" width="28" height="26" class="combo"/>
-<text x="673" y="45" class="combo tap">DELETE</text>
+<rect rx="6" ry="6" x="657" y="88" width="28" height="26" class="combo"/>
+<text x="671" y="101" class="combo tap">DELETE</text>
 </g>
 </g>
 </g>

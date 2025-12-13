@@ -200,7 +200,7 @@ combos:
   k: ESC
 - p: [16, 17, 18]
   k: ENTER
-- p: [6, 7]
+- p: [16, 17]
   k: BACKSPACE
-- p: [8, 7]
+- p: [17, 18]
   k: DELETE
