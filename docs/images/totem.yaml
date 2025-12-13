@@ -33,7 +33,7 @@ layers:
   - .
   - /
   - ''''
-  - {t: ESC, h: VOW}
+  - {t: ESC, h: BASE}
   - {t: TAB, h: ADJ}
   - LEFT SHIFT
   - {t: SPACE, h: NAVI}
@@ -75,7 +75,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: VOW, type: held}
+  - {t: BASE, type: held}
   - '0'
   - {t: ▽, type: trans}
   SYM:
@@ -113,7 +113,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&gif'
-  - VOW
+  - BASE
   - {t: ▽, type: trans}
   - {t: PP, type: held}
   - {t: ▽, type: trans}
@@ -156,45 +156,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  VOW:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: '&ac_egrv_l', s: '&ac_egrv_u'}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: '&ac_ugrv_l', s: '&ac_ugrv_u'}
-  - {t: '&ac_igrv_l', s: '&ac_igrv_u'}
-  - {t: '&ac_ogrv_l', s: '&ac_ogrv_u'}
-  - {t: ▽, type: trans}
-  - {t: '&ac_agrv_l', s: '&ac_agrv_u'}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - ''
 combos:
 - p: [1, 2]
   k: ESC
