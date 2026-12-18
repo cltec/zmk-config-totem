@@ -2,4 +2,5 @@ on: [push, pull_request, workflow_dispatch]
 
 jobs:
   build:
-    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@main
+    # Keep the workflow compatible with the manifest's Zephyr 3.5 firmware.
+    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@v0.3.0
