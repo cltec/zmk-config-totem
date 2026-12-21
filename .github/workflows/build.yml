@@ -1,5 +1,49 @@
 on: [push, pull_request, workflow_dispatch]
 
+permissions:
+  contents: read
+
 jobs:
   build:
-    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@main
+    # Keep the workflow compatible with the manifest's Zephyr 3.5 firmware.
+    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@v0.3.0
+
+  publish:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Publish firmware release
+        shell: bash
+        run: |
+          tag="firmware-$GITHUB_SHA"
+          release=$(gh release view "$tag" --json assets,isDraft 2>/dev/null) || release=
+
+          if ! jq -e 'any(.assets[]; .name == "firmware.zip" and .state == "uploaded" and .size > 0)' <<< "$release" >/dev/null; then
+            artifact_id=$(gh api "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID/artifacts" \
+              | jq -er '[.artifacts[] | select(.name == "firmware" and (.expired | not))] | if length == 1 then .[0].id else error("Expected one current firmware artifact") end')
+            gh api "repos/$GH_REPO/actions/artifacts/$artifact_id/zip" > firmware.zip
+            unzip -tq firmware.zip
+            unzip -Z1 firmware.zip | LC_ALL=C sort | diff -u <(printf '%s\n' \
+              settings_reset-seeeduino_xiao_ble-zmk.uf2 \
+              totem_left-seeeduino_xiao_ble-zmk.uf2 \
+              totem_right-seeeduino_xiao_ble-zmk.uf2) -
+
+            if [[ -z "$release" ]]; then
+              gh release create "$tag" --draft --target "$GITHUB_SHA" \
+                --title "TOTEM firmware ${GITHUB_SHA:0:12}" \
+                --notes "Contains the left, right, and settings-reset UF2s for the XIAO BLE TOTEM."
+            fi
+            # Replace only a failed upload; a completed asset passes the check above.
+            gh release upload "$tag" firmware.zip --clobber
+          fi
+
+          if [[ -z "$release" ]] || jq -e '.isDraft' <<< "$release" >/dev/null; then
+            gh release edit "$tag" --draft=false
+          fi
